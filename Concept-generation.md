@@ -122,3 +122,4 @@ SI NO | Functions
 # B. Function tree
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-2/assets/147841615/a0e91735-6ec5-4ab6-b05b-2a1b8c7e1689)
 
+# C. Morphological chart
