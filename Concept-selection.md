@@ -17,3 +17,5 @@ Total |   | 9 | -7 | 0 | -8
 <!--EndFragment-->
 </body>
 </html>
+
+# B. Justifications
