@@ -236,3 +236,38 @@ SL. No. | Subsystem
 <!--EndFragment-->
 </body>
 </html>
+
+
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+# D.2 Interaction details.
+
+Rotation part | Apply Tilak | Serve Prasad | Pouring Flowers
+-- | -- | -- | --
+Spatial | NO | YES | YES
+Data | NO | YES | NO
+Material | NO | NO | NO
+  |   |   |  
+  |   |   |  
+Apply Tilak | Rotation part | Serve Prasad | Pouring Flowers
+Spatial | NO | YES | YES
+Data | NO | YES | YES
+Material | NO | NO | NO
+  |   |   |  
+serve parsad | Pouring Flowers | Apply Tilak | Rotation part
+Spatial | YES | YES | NO
+Data | YES | YES | NO
+Material | NO | NO | NO
+  |   |   |  
+Pouring Flower | Rotation part | Apply Tilak | Serve Prasad
+Spatial | YES | YES | YES
+Data | YES | YES | YES
+Material | NO | NO | NO
+
+<!--EndFragment-->
+</body>
+</html>
+
