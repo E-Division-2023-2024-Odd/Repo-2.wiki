@@ -209,3 +209,10 @@ SI NO | Objective | Score Allocated | Justification for the Score
 </body>
 
 </html>
+
+# C  Design Architecture.
+
+    ### Function cluster.
+
+![image](https://github.com/E-Division-2023-2024-Odd/Repo-2/assets/147841615/91217111-8528-4405-8afe-a6436402c67a)
+
