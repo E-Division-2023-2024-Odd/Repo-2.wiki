@@ -222,3 +222,17 @@ SI NO | Objective | Score Allocated | Justification for the Score
 ![74165327-c3c8-4917-beff-43ec19f89aa7](https://github.com/E-Division-2023-2024-Odd/Repo-2/assets/147841615/0fdc0d58-de31-46d6-aa64-cfe98e73b5d6)
 
 # D.1 Subsystem list.
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+SL. No. | Subsystem
+-- | --
+1 | Rotation part
+2 | Apply Tilak
+3 | Serve Prasad
+4 | Pouring Flowers
+
+<!--EndFragment-->
+</body>
+</html>
