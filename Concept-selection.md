@@ -216,3 +216,7 @@ SI NO | Objective | Score Allocated | Justification for the Score
 
 ![image](https://github.com/E-Division-2023-2024-Odd/Repo-2/assets/147841615/91217111-8528-4405-8afe-a6436402c67a)
 
+# D  Selected design
+
+
+![74165327-c3c8-4917-beff-43ec19f89aa7](https://github.com/E-Division-2023-2024-Odd/Repo-2/assets/147841615/0fdc0d58-de31-46d6-aa64-cfe98e73b5d6)
